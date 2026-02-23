@@ -2,12 +2,7 @@
 
 > AI-powered recipe discovery that turns ingredient photos into delicious meals
 
-[![Live Demo](https://img.shields.io/badge/🚀_Live_Demo-Visit_App-blue?style=for-the-badge)](https://smart-recipe-generator-blond.vercel.app)
-[![API Docs](https://img.shields.io/badge/📚_API-Documentation-green?style=for-the-badge)](https://smart-recipe-generator-t7pt.onrender.com/docs)
 
-**🌐 Live Application:** https://smart-recipe-generator-blond.vercel.app  
-**📚 API Backend:** https://smart-recipe-generator-t7pt.onrender.com  
-**📖 API Documentation:** https://smart-recipe-generator-t7pt.onrender.com/docs
 
 ---
 
